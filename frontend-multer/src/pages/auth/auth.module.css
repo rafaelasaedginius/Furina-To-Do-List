@@ -1,0 +1,209 @@
+.fullScreenWrapper {
+  display: flex;
+  min-height: calc(100vh - 56px);
+  width: 100%;
+  overflow: hidden;
+  font-family: 'Playfair Display', serif;
+}
+
+.imageSide {
+  flex: 1;
+  background: linear-gradient(135deg, #97D9FF 0%, #7DC8F5 100%);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.imageWrapper {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.formSide {
+  flex: 1;
+  background: linear-gradient(135deg, #E8F4FC 0%, #D4E8F7 50%, #C0DCF2 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem;
+  min-height: calc(100vh - 56px);
+}
+
+.formSideScrollable {
+  overflow-y: auto;
+}
+
+.formCard {
+  background: white;
+  padding: 2.5rem;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(26, 37, 81, 0.15);
+  border: 2px solid #97D9FF;
+  max-width: 450px;
+  width: 100%;
+}
+
+.title {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  color: #1A2551;
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  text-shadow: 0 2px 4px rgba(26, 37, 81, 0.1);
+}
+
+.label {
+  font-family: 'Playfair Display', serif;
+  color: #1A2551;
+  font-weight: 600;
+  font-size: 0.95rem;
+  margin-bottom: 0.5rem;
+  display: block;
+}
+
+.inputGroup {
+  margin-bottom: 1.25rem;
+}
+
+.input {
+  font-family: 'Playfair Display', serif;
+  width: 100%;
+  padding: 0.85rem 1rem;
+  border: 2px solid #97D9FF;
+  border-radius: 12px;
+  font-size: 0.95rem;
+  color: #1A2551;
+  background: #F4F8FD;
+  transition: all 0.3s ease;
+  outline: none;
+}
+
+.input:focus {
+  border-color: #1A2551;
+  background: white;
+  box-shadow: 0 0 0 3px rgba(151, 217, 255, 0.2);
+}
+
+.input::placeholder {
+  color: #97a5c7;
+  font-style: italic;
+}
+
+.errorAlert {
+  background: #fff5f5;
+  border: 2px solid #ffcccc;
+  color: #dc3545;
+  padding: 0.75rem 1rem;
+  border-radius: 12px;
+  margin-bottom: 1.25rem;
+  font-family: 'Playfair Display', serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.submitButton {
+  font-family: 'Playfair Display', serif;
+  width: 100%;
+  padding: 0.9rem 1.5rem;
+  background: #1A2551;
+  color: #F4F8FD;
+  border: 2px solid #97D9FF;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(26, 37, 81, 0.2);
+  margin-top: 0.5rem;
+}
+
+.submitButton:hover:not(:disabled) {
+  background: #2D386B;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(26, 37, 81, 0.3);
+}
+
+.submitButton:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.footerText {
+  text-align: center;
+  margin-top: 1.5rem;
+  margin-bottom: 0;
+  color: #6c757d;
+  font-family: 'Playfair Display', serif;
+  font-size: 0.95rem;
+}
+
+.footerLink {
+  color: #1A2551;
+  font-weight: 700;
+  text-decoration: none;
+  border-bottom: 2px solid #97D9FF;
+  transition: all 0.2s ease;
+}
+
+.footerLink:hover {
+  color: #2D386B;
+  border-bottom-color: #1A2551;
+}
+
+.loadingText {
+  font-family: 'Playfair Display', serif;
+  text-align: center;
+  padding: 3rem;
+  color: #1A2551;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+@media (max-width: 991px) {
+  .imageSide {
+    display: none !important;
+  }
+
+  .formSide {
+    padding: 2rem 1.5rem;
+  }
+
+  .formCard {
+    padding: 2rem;
+  }
+
+  .title {
+    font-size: 1.75rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .formSide {
+    padding: 1.5rem 1rem;
+  }
+
+  .formCard {
+    padding: 1.5rem;
+  }
+
+  .title {
+    font-size: 1.5rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .input {
+    padding: 0.75rem 0.9rem;
+    font-size: 0.9rem;
+  }
+
+  .submitButton {
+    padding: 0.8rem 1.25rem;
+    font-size: 0.95rem;
+  }
+}
