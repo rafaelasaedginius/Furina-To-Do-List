@@ -6,7 +6,11 @@ Disclaimer
 This mini-project was developed incrementally over a period of time as part of a structured learning process. While the development occurred in stages and had been documentated as an assignment before. The codebase has been consolidated and uploaded to this repository in its current form for archival and showcase purposes.
 
 Technical Stack
-The application is built using a modern full-stack architecture. The Backend is powered by NestJS, utilizing its modular structure to handle server-side logic and API endpoints. The Frontend is developed with React, providing a responsive and dynamic user interface. A core feature of this project is the integration of a simple Multer implementation, which facilitates seamless file uploads and storage management between the client and the server.
+The application is built using a modern full-stack architecture. The Backend is powered by NestJS, utilizing its modular structure to handle server-side logic and API endpoints.
+
+On the Frontend, the application leverages React to deliver a highly responsive and interactive user experience. By utilizing React Hooks, the project manages complex UI states efficiently—ensuring that the To-Do list updates, file uploads, and task transitions feel seamless to the user. This component-based approach allows for a clean separation of concerns and a scalable interface.
+
+A core feature of this project is the integration of a simple Multer implementation, which facilitates seamless file uploads and storage management between the React client and the NestJS server.
 
 ## 1. Repository structure
 ```
